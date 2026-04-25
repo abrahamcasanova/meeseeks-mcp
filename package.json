@@ -1,0 +1,42 @@
+{
+  "name": "@meeseeks-sdk/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for @meeseeks-sdk/core — quality gate tool for Claude Code",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "meeseeks-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@meeseeks-sdk/core": "^0.3.1",
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "typescript": "^5.7.3"
+  },
+  "keywords": [
+    "mcp",
+    "llm",
+    "quality-gate",
+    "claude",
+    "ai",
+    "code-generation"
+  ],
+  "author": "Abraham Casanova <abrahamcasanovac@outlook.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abrahamcasanova/meeseeks-mcp.git"
+  }
+}
